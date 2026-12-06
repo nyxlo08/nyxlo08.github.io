@@ -4,6 +4,9 @@ Eine eigenständig gebaute, moderne **Gentoo Linux Live- & Installations-ISO** m
 
 ---
 
+> **⚠️ Hinweis / Testphase:** Dieses Projekt befindet sich aktuell noch in der **frühen Testphase**. Die ISO bootet bereits in virtuellen Maschinen (QEMU), auf echter Laptop-/Hybrid-Hardware (z. B. Intel + NVIDIA) werden TTY- und Grafiktreiber im Initramfs gerade noch überarbeitet.
+
+
 ## Highlights & Ausstattung
 
 - **Basis:** Gentoo Linux 2.18 (`systemd`, `x86_64`)
