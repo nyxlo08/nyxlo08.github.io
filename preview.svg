@@ -1,0 +1,19 @@
+<svg xmlns="http://w3.org" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="txt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#050507"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <text x="600" y="195" fill="#a78bfa" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="24" font-weight="600" text-anchor="middle" letter-spacing="2">UNOFFICIAL · STAGE 3 · CALAMARES · KDE PLASMA</text>
+  <text x="600" y="295" fill="#f5f5f7" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="74" font-weight="700" text-anchor="middle" letter-spacing="-2">Gentoo ohne</text>
+  <text x="600" y="382" fill="url(#txt)" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="74" font-weight="700" text-anchor="middle" letter-spacing="-2">Terminal-Gefrickel.</text>
+  <text x="600" y="465" fill="#86868b" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="28" text-anchor="middle">Echtes Gentoo in ~5 Minuten grafisch installiert · Created by Louis</text>
+</svg>
