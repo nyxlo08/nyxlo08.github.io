@@ -4,7 +4,7 @@ Eine eigenständig gebaute, moderne **Gentoo Linux Live- & Installations-ISO** m
 
 ---
 
-> **⚠️ Hinweis / Testphase:** Dieses Projekt befindet sich aktuell noch in der **frühen Testphase**. Die ISO bootet bereits in virtuellen Maschinen (QEMU), auf echter Laptop-/Hybrid-Hardware (z. B. Intel + NVIDIA) werden TTY- und Grafiktreiber im Initramfs gerade noch überarbeitet.
+> **⏸️ Status / Kurze Entwicklungspause:** Das Projekt befindet sich aktuell in einer kurzen Pause (Testphase). Der Fix für echte Laptop-/Hybrid-Hardware ist bereits lokal gebaut und wird **ab Freitag / Sonntag** weitergetestet und hochgeladen.
 
 
 ## Highlights & Ausstattung
