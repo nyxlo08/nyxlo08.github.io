@@ -42,6 +42,14 @@ Eine eigenständig gebaute, moderne **Gentoo Linux Live- & Installations-ISO** m
 
 ---
 
+
+## 📱 Gentoo Mobile Edition (Geplant / ARM64)
+
+- **Architektur:** `aarch64` (ARM64) mit **KDE Plasma Mobile** & Mainline-Linux-Kernel
+- **Ziel-Hardware:** Unterstützte Mainline-Smartphones wie das **Samsung Galaxy S10 (`SM-G973F` / `beyond1lte`)** sowie universal per Termux/proot
+
+---
+
 ## Hinweise (Beta)
 
 - Die Installationsdauer hängt von der verwendeten Hardware ab (ca. **5–20 Minuten** je nach NVMe-SSD, SATA-SSD oder USB-Stick-Geschwindigkeit).
